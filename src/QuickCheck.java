@@ -15,6 +15,19 @@ public class QuickCheck {
    * @param node the root node of the binary tree
    */
   public static void printLongerThan7(TreeNode<String> node) {
+    // do a null check first
+    if (node == null) {
+      return;
+    }
+
+    // we need a if condation to check if the string is bigger then 7
+    if (node.value.length() > 7) {
+      System.out.println(node.value);
+    }
+
+    printLongerThan7(node.left);
+    printLongerThan7(node.right);
+
   }
 
   /**
@@ -28,6 +41,17 @@ public class QuickCheck {
    * @return the sum of all odd-valued nodes
    */
   public static int oddSum(TreeNode<Integer> node) {
-      return -1;
+    // do our null check
+    if (node == null) {
+      return 0;
+    }
+
+    // make our varibles
+    int total = 0;
+
+    // do our if statment to check if odd
+    if (node.value % 2 != 0) {
+
+    }
   }
 }
